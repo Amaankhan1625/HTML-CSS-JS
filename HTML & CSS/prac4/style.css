@@ -1,0 +1,172 @@
+*{
+    font-size: 10px
+  font-family: 'Poppins', sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-image: url("images.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+   
+}
+.Box{
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 400px;
+    padding: 20px;
+    box-sizing: border-box;
+    border: 1px solid black;
+    border-radius: 20px;
+    backdrop-filter: blur(50px);
+    color: black
+}
+
+.Username{
+    margin: 10px 0;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+
+.pass{
+    margin: 10px 0;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.line{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+.extra{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin: 10px 0;
+    padding: 5px 10px;
+    box-sizing: border-box;
+}
+
+.btnn{
+    margin: 10px;
+    padding: 10px;
+}
+
+.in{
+    display:flex;
+    align-items: center;
+    width: 100%;
+    height:48px;
+    border: 0.5px solid black;
+    border-radius: 12px;
+    padding:0 5px;
+    gap:5px;
+    color: white;
+    background: linear-gradient(180deg, #83629e 0%, #9b77a9 50%, #b68cb4 100%);
+    box-sizing: border-box;
+}
+
+ input {
+    border: none;
+    outline: none;
+    background: transparent;
+    margin: 5px;
+    padding: 5px;
+}   
+
+.in input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+input::placeholder {
+    color: white;
+}
+
+.check {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+a{
+    color: inherit; 
+    text-decoration: none;
+}
+
+.material-symbols-outlined {
+     font-size: 20px !important;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+input[type="checkbox"] {
+    background-color: #c27abc;
+    accent-color: #c27abc;
+}
+
+input[type="checkbox"]:checked {
+    background-color: black;
+    border-color: #d58bc9;
+}
+
+
+.insidebtn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    background-color:#83629e;
+    
+}
+
+button{
+    background-color:#83629e;
+    margin: 0;
+    border: none;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0px;
+}
+
+.bigtext h1 {
+    margin: 0;
+    padding: 0;
+    line-height: 1.2;
+}
+
+.smalltext p {
+    margin: 0;
+    padding: 0;
+    line-height: 1.2;
+}

@@ -1,0 +1,99 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.main{
+    height:80vh ;
+    width:100% ;
+    border:1px solid black ;
+    background-image: url('image.jpg'); 
+    background-repeat: no-repeat;
+    background-size: max(1200px,100vw) ;
+    background-position: center center;
+    background-color: black ;
+    position: relative;
+    
+   
+   
+} 
+
+.main .box{
+   height:80vh ;
+   width:100% ;
+   opacity: 0.99;
+   position: absolute;
+
+    
+    
+}
+
+nav{
+    padding:15px;
+    display:flex ;
+    justify-content:space-between ;
+    align-items:center ;
+    height:10vh ;
+    max-width: 90vw;
+    
+}
+
+.logo{
+    display:flex;
+    color:red;
+    align-content:center;
+    margin-left:50px ;
+}
+
+.nav{
+    display:flex;
+   justify-content:space-around ;
+}
+
+a{
+    text-decoration:none ;
+    color:white ;
+    padding:10px ;
+}
+
+.extra{
+    display:flex ;
+    justify-content:space-around ;
+    margin-right:50px ;
+}
+
+#lang{
+    border:1px solid black ;
+    align-content:center ;
+    background-color: red;
+    color:white ;
+    margin:5px ;
+    padding:5px ;
+    border-radius:5px ;
+}
+
+#login{
+    cursor:pointer ;
+    border:1px solid black ;
+    background-color: red;
+    color:white ;
+    align-content:center ;
+    margin:5px ;
+    padding:5px ;
+    border-radius:5px ;
+}
+
+.logo{
+  font-family: 'Bebas Neue', sans-serif;
+  color: #E50914; /* Signature Netflix Red */
+  font-size: 3rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.8);
+  
+  
+  transform: scaleY(1.1); 
+}
+
+
