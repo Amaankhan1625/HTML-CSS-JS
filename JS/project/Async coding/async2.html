@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="h"> Bonjour world </h1> 
+    <button id="start">Start</button>
+    <button id="stop">Stop</button>
+      
+       <script>
+        const saydate = () => {
+            console.log("hello", Date.now());
+        };
+
+        console.log("Script started!");
+
+        const intervalId = setInterval(saydate, 1000);
+
+        clearInterval(intervalId);
+    </script>
+</body>
+</html>
